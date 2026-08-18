@@ -1,5 +1,32 @@
 # 🐾 Whiskique Pet Shop — E-Commerce Analytics
+# 🖼️ Dashboard Preview
 
+## Sales Overview
+
+<img width="1332" height="752" alt="image" src="https://github.com/user-attachments/assets/f7e99557-c8f7-418e-982b-edfbd19e2dbb" />
+
+
+## Customer Analysis
+
+<img width="1335" height="752" alt="image" src="https://github.com/user-attachments/assets/03a85e56-fdc5-4fe6-88bb-5f532f504a1b" />
+
+
+## Product Analysis
+
+<img width="1325" height="748" alt="image" src="https://github.com/user-attachments/assets/242eff30-3815-47d8-8e43-fb93d8e94142" />
+
+
+## Quantity Analysis
+
+
+<img width="1325" height="755" alt="image" src="https://github.com/user-attachments/assets/c0b40732-b995-4845-92f3-da0ce1744bca" />
+
+## Shipping Analysis
+
+<img width="1335" height="745" alt="image" src="https://github.com/user-attachments/assets/b8722ef4-f9b2-4828-8986-77b8746b5fe8" />
+
+
+---
 ## 📌 Project Overview
 
 **Whiskique Pet Shop Analytics** is an interactive **Power BI e-commerce project** designed to analyze the commercial performance of a fictional pet shop operating across the United States.
@@ -190,34 +217,7 @@ The dashboard helps answer questions such as:
 ---
 
 
-# 🖼️ Dashboard Preview
 
-## Sales Overview
-
-<img width="1332" height="752" alt="image" src="https://github.com/user-attachments/assets/f7e99557-c8f7-418e-982b-edfbd19e2dbb" />
-
-
-## Customer Analysis
-
-<img width="1335" height="752" alt="image" src="https://github.com/user-attachments/assets/03a85e56-fdc5-4fe6-88bb-5f532f504a1b" />
-
-
-## Product Analysis
-
-<img width="1325" height="748" alt="image" src="https://github.com/user-attachments/assets/242eff30-3815-47d8-8e43-fb93d8e94142" />
-
-
-## Quantity Analysis
-
-
-<img width="1325" height="755" alt="image" src="https://github.com/user-attachments/assets/c0b40732-b995-4845-92f3-da0ce1744bca" />
-
-## Shipping Analysis
-
-<img width="1335" height="745" alt="image" src="https://github.com/user-attachments/assets/b8722ef4-f9b2-4828-8986-77b8746b5fe8" />
-
-
----
 
 # 🚀 Skills Demonstrated
 
